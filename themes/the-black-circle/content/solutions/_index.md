@@ -1,6 +1,4 @@
 ---
-title: "Digital Asset Solutions | Institutional-Grade Crypto Wealth Management | The Black Circle"
-description: "Comprehensive digital asset solutions including custody, lending, yield strategies, and trading for distinguished clients. Bank-grade security with institutional liquidity and white-glove service."
-sitemap:
-  disable : true
+title: "Solutions | The Black Circle"
+description: "Wealth planning, investment management, secondary market deals, and tailored solutions, with specialist gold and bitcoin capabilities. For professional and institutional clients only."
 ---

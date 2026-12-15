@@ -1,4 +1,4 @@
 ---
-title: " BECOME A CLIENT | Join The Black Circle | Exclusive Digital Wealth Management"
-description: "Apply for exclusive access to The Black Circle's institutional-grade digital asset management platform. Membership by invitation for qualified ultra-high-net-worth individuals and institutions."
+title: "Become a Client | The Black Circle"
+description: "Professional investors and institutions can request a confidential introduction to The Black Circle. Complete the form and a dedicated manager will contact you to discuss your needs in confidence."
 ---
