@@ -13,6 +13,9 @@
 {{ with .Description }} 
 <meta name="description" content="{{ . }}">
 {{ end }}
+{{ if .Params.noindex }}
+<meta name="robots" content="noindex">
+{{ end }}
 {{ partial "seo.html" . }}
 {{ if not hugo.IsServer }}
 <script>window.tbcTrackingEnabled = true;</script>
