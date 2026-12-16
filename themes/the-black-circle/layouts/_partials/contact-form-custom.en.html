@@ -1,4 +1,5 @@
 <form class="tbc-form" id="lead-form">
+  <input type="text" name="hp" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
   <div class="form-row">
     <input type="text" name="name" placeholder="Full name" required>
     <input type="email" name="email" placeholder="Email address" required>
@@ -49,6 +50,8 @@
     e.preventDefault();
     status.textContent='Submitting...';
     var data={};new FormData(form).forEach(function(v,k){data[k]=v;});
+    data.eligible=!!form.elements.eligible.checked;
+    data.updates=!!form.elements.updates.checked;
     if(apiUrl){
       fetch(apiUrl,{
         method:'POST',

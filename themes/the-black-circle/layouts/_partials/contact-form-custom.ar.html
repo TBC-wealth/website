@@ -1,4 +1,5 @@
 <form class="tbc-form" id="lead-form">
+  <input type="text" name="hp" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
   <div class="form-row">
     <input type="text" name="name" placeholder="الاسم الكامل" required>
     <input type="email" name="email" placeholder="البريد الإلكتروني" required>
@@ -49,6 +50,8 @@
     e.preventDefault();
     status.textContent='جاري الإرسال...';
     var data={};new FormData(form).forEach(function(v,k){data[k]=v;});
+    data.eligible=!!form.elements.eligible.checked;
+    data.updates=!!form.elements.updates.checked;
     if(apiUrl){
       fetch(apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(function(r){if(r.ok){status.textContent='شكراً لك. تم إرسال طلبك. سنتواصل معك بسرية.';form.reset();}else{status.textContent='حدث خطأ في الإرسال. يرجى الإرسال إلى info@theblackcircle.com مباشرة.';}})

@@ -1,4 +1,5 @@
 <form class="tbc-form" id="lead-form">
+  <input type="text" name="hp" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
   <div class="form-row">
     <input type="text" name="name" placeholder="全名" required>
     <input type="email" name="email" placeholder="電子郵件" required>
@@ -49,6 +50,8 @@
     e.preventDefault();
     status.textContent='提交中...';
     var data={};new FormData(form).forEach(function(v,k){data[k]=v;});
+    data.eligible=!!form.elements.eligible.checked;
+    data.updates=!!form.elements.updates.checked;
     if(apiUrl){
       fetch(apiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(function(r){if(r.ok){status.textContent='感謝您。您的請求已提交。我們將保密地與您聯繫。';form.reset();}else{status.textContent='提交時出現問題。請直接電郵至 info@theblackcircle.com。';}})
